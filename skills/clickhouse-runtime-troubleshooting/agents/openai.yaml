@@ -1,0 +1,4 @@
+interface:
+  display_name: "ClickHouse Troubleshooting"
+  short_description: "Diagnose ClickHouse runtime issues and system table bloat"
+  default_prompt: "Use $clickhouse-runtime-troubleshooting to diagnose ClickHouse CPU spikes, merge failures, and system table growth."
